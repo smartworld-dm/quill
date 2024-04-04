@@ -1,15 +1,15 @@
 {
   "name": "website",
-  "version": "2.0.0-rc.4",
+  "version": "2.0.0-rc.5",
   "description": "Quill official website",
   "private": true,
   "homepage": "https://quilljs.com",
   "keywords": [],
   "license": "BSD-3-Clause",
   "scripts": {
-    "dev": "PORT=$npm_package_config_ports_website next dev",
-    "start": "npm run dev",
-    "build": "next build",
+    "dev": "node init && PORT=$npm_package_config_ports_website next dev",
+    "start": "node init && npm run dev",
+    "build": "node init && next build",
     "lint": "next lint",
     "serve": "npm run serve"
   },
